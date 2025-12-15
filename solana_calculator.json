@@ -1,0 +1,162 @@
+{
+  "address": "55F9PSmnD5KpC5sLjPTsQp5VKNPtvtjQv7eAUAcuHRMw",
+  "metadata": {
+    "name": "solana_calculator",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Created with Anchor"
+  },
+  "instructions": [
+    {
+      "name": "add",
+      "discriminator": [
+        41,
+        249,
+        249,
+        146,
+        197,
+        111,
+        56,
+        181
+      ],
+      "accounts": [],
+      "args": [
+        {
+          "name": "a",
+          "type": "i64"
+        },
+        {
+          "name": "b",
+          "type": "i64"
+        }
+      ]
+    },
+    {
+      "name": "divide",
+      "discriminator": [
+        20,
+        209,
+        165,
+        165,
+        178,
+        152,
+        253,
+        210
+      ],
+      "accounts": [],
+      "args": [
+        {
+          "name": "a",
+          "type": "i64"
+        },
+        {
+          "name": "b",
+          "type": "i64"
+        }
+      ]
+    },
+    {
+      "name": "modulo",
+      "discriminator": [
+        126,
+        0,
+        130,
+        141,
+        238,
+        121,
+        181,
+        235
+      ],
+      "accounts": [],
+      "args": [
+        {
+          "name": "a",
+          "type": "i64"
+        },
+        {
+          "name": "b",
+          "type": "i64"
+        }
+      ]
+    },
+    {
+      "name": "multiply",
+      "discriminator": [
+        110,
+        145,
+        192,
+        50,
+        23,
+        151,
+        245,
+        130
+      ],
+      "accounts": [],
+      "args": [
+        {
+          "name": "a",
+          "type": "i64"
+        },
+        {
+          "name": "b",
+          "type": "i64"
+        }
+      ]
+    },
+    {
+      "name": "power",
+      "discriminator": [
+        165,
+        142,
+        187,
+        252,
+        201,
+        34,
+        206,
+        248
+      ],
+      "accounts": [],
+      "args": [
+        {
+          "name": "base",
+          "type": "i64"
+        },
+        {
+          "name": "exponent",
+          "type": "u32"
+        }
+      ]
+    },
+    {
+      "name": "subtract",
+      "discriminator": [
+        205,
+        116,
+        109,
+        140,
+        76,
+        83,
+        72,
+        208
+      ],
+      "accounts": [],
+      "args": [
+        {
+          "name": "a",
+          "type": "i64"
+        },
+        {
+          "name": "b",
+          "type": "i64"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "DivisionByZero",
+      "msg": "Division by zero is not allowed"
+    }
+  ]
+}
